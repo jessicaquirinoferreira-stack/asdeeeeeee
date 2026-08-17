@@ -1,0 +1,6 @@
+{
+  "name": "Carlos Igreen - Economia de Energia",
+  "description": "Site oficial de vendas de Carlos Lenz (Carlos Igreen), Licenciado Oficial iGreen Energy. Economize até 30% na sua conta de luz sem custos ou obras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
